@@ -23,9 +23,7 @@ nav{
     display:flex;
     justify-content:center;
     align-items:center;
-    gap:40px;
     box-shadow:0 4px 10px rgba(0,0,0,.2);
-    z-index:1000;
 }
 
 nav a{

@@ -67,7 +67,7 @@ body{
     padding:15px;
     border:none;
     border-radius:10px;
-    background:#5b4bc4;
+    background:#6756d7;
     color:white;
     font-size:17px;
     font-weight:bold;
@@ -76,7 +76,7 @@ body{
 }
 
 .card button:hover{
-    background:#4637a8;
+    background:#1a105f;
 }
 
 @media(max-width:768px){

@@ -23,9 +23,7 @@ nav{
     display:flex;
     justify-content:center;
     align-items:center;
-    gap:35px;
     box-shadow:0 4px 10px rgba(0,0,0,.2);
-    z-index:1000;
 }
 
 nav a{
@@ -90,7 +88,7 @@ nav a:hover{
 
 .btn:hover{
     transform:translateY(-3px);
-    background:#5869d8;
+    background:#29368b;
 }
 
 /* ---------- Special Buttons ---------- */
@@ -100,7 +98,7 @@ nav a:hover{
 }
 
 #btn-clear:hover{
-    background:#dc2626;
+    background:#981717;
 }
 
 #btn-backspace{
@@ -108,7 +106,7 @@ nav a:hover{
 }
 
 #btn-backspace:hover{
-    background:#d97706;
+    background:#aa5d05;
 }
 
 #btn-equal{
@@ -117,7 +115,7 @@ nav a:hover{
 }
 
 #btn-equal:hover{
-    background:#16a34a;
+    background:#0d682e;
 }
 
 /* ---------- Responsive ---------- */
