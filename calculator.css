@@ -1,0 +1,148 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:linear-gradient(135deg,#667eea,#764ba2);
+    padding-top:40px;
+}
+
+/* ---------- Navbar ---------- */
+
+nav{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:40px;
+    background:#5b4bc4;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:35px;
+    box-shadow:0 4px 10px rgba(0,0,0,.2);
+    z-index:1000;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#c1a144;
+}
+
+/* ---------- Calculator Card ---------- */
+
+.container{
+    width:400px;
+    background:white;
+    margin:25px auto;
+    padding:25px;
+    border-radius:20px;
+    box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+
+/* ---------- Display ---------- */
+
+#display{
+    width:100%;
+    height:70px;
+    border:none;
+    outline:none;
+    border-radius:12px;
+    background:#f4f6ff;
+    border:2px solid #667eea;
+    font-size:30px;
+    text-align:right;
+    padding:15px;
+    margin-bottom:20px;
+    color:#333;
+}
+
+/* ---------- Buttons ---------- */
+
+.btn-group{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:12px;
+}
+
+.btn{
+    height:60px;
+    border:none;
+    border-radius:12px;
+    font-size:22px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+    background:#667eea;
+    color:white;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+    background:#5869d8;
+}
+
+/* ---------- Special Buttons ---------- */
+
+#btn-clear{
+    background:#ef4444;
+}
+
+#btn-clear:hover{
+    background:#dc2626;
+}
+
+#btn-backspace{
+    background:#f59e0b;
+}
+
+#btn-backspace:hover{
+    background:#d97706;
+}
+
+#btn-equal{
+    background:#22c55e;
+    grid-column:span 2;
+}
+
+#btn-equal:hover{
+    background:#16a34a;
+}
+
+/* ---------- Responsive ---------- */
+
+@media(max-width:768px){
+
+    nav{
+        gap:17px;
+    }
+
+    nav a{
+        font-size:15px;
+    }
+
+    .container{
+        width:85%;
+        padding:17px;
+    }
+
+    .btn{
+        height:50px;
+        font-size:18px;
+    }
+
+    #display{
+        font-size:24px;
+    }
+}
